@@ -1,5 +1,5 @@
 # andegar-atelier
-name: Build Mandegar Atelier APK
+name: Build Mandegar Ateli: Build Mandegar Atelier APKer APK
 
 on:
   workflow_dispatch:
